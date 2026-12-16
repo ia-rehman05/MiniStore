@@ -1,0 +1,38 @@
+
+name: MiniStore CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+      - main
+  push:
+    branches:
+      - develop
+      - main
+      
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Restore dependencies
+        run: dotnet restore MiniStore.sln
+
+      - name: Build solution
+        run: dotnet build MiniStore.sln --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test MiniStore.sln --configuration Release --no-build
