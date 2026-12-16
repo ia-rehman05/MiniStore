@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\MiniStore\MiniStore.Api.csproj" />
+    <ProjectReference Include="..\..\MiniStore\MiniStore.Api.csproj" />
   </ItemGroup>
 
   <ItemGroup>
