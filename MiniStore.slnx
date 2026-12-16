@@ -1,3 +1,12 @@
 <Solution>
-  <Project Path="MiniStore/MiniStore.csproj" />
+  <Folder Name="/Tests/">
+    <Project Path="MiniStore.Api.IntegrationTests/MiniStore.Api.IntegrationTests.csproj" Id="ee8daf02-759c-4bc3-9c6c-c9426b45eeb8" />
+    <Project Path="MiniStore.Application.UnitTests/MiniStore.Application.UnitTests.csproj" Id="58447c90-3063-4b88-be38-ed3bdded6371" />
+    <Project Path="MiniStore.Architecture.Tests/MiniStore.Architecture.Tests.csproj" Id="46b77ed0-67c0-4dec-9f96-e3948aeeb380" />
+    <Project Path="MiniStore.Domain.UnitTests/MiniStore.Domain.UnitTests.csproj" Id="8f697af6-0ca1-41e4-9cdf-357b75105b25" />
+  </Folder>
+  <Project Path="MiniStore.Application/MiniStore.Application.csproj" Id="3c7317d6-d594-4dbe-950f-8c314bc43b62" />
+  <Project Path="MiniStore.Domain/MiniStore.Domain.csproj" Id="fff0c05c-897b-4b1a-ad8e-c9b30f71e059" />
+  <Project Path="MiniStore.Infrastructure/MiniStore.Infrastructure.csproj" Id="db1e7fb4-db97-4cbb-a6d0-e554fcbe53ec" />
+  <Project Path="MiniStore/MiniStore.Api.csproj" />
 </Solution>
