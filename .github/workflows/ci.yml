@@ -29,10 +29,10 @@ jobs:
           global-json-file: global.json
 
       - name: Restore dependencies
-        run: dotnet restore MiniStore.sln
+        run: dotnet restore MiniStore.slnx
 
       - name: Build solution
-        run: dotnet build MiniStore.sln --configuration Release --no-restore
+        run: dotnet build MiniStore.slnx --configuration Release --no-restore
 
       - name: Run tests
-        run: dotnet test MiniStore.sln --configuration Release --no-build
+        run: dotnet test MiniStore.slnx --configuration Release --no-build

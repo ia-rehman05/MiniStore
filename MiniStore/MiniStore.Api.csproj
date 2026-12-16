@@ -22,7 +22,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MiniStore.Application\MiniStore.Application.csproj" />
-    <ProjectReference Include="..\MiniStore.Infrastructure\MiniStore.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

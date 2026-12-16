@@ -15,10 +15,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\MiniStore.Application\MiniStore.Application.csproj" />
-    <ProjectReference Include="..\MiniStore.Domain\MiniStore.Domain.csproj" />
-    <ProjectReference Include="..\MiniStore.Infrastructure\MiniStore.Infrastructure.csproj" />
-    <ProjectReference Include="..\MiniStore\MiniStore.Api.csproj" />
+    <ProjectReference Include="..\..\MiniStore.Application\MiniStore.Application.csproj" />
+    <ProjectReference Include="..\..\MiniStore.Domain\MiniStore.Domain.csproj" />
+    <ProjectReference Include="..\..\MiniStore.Infrastructure\MiniStore.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\MiniStore\MiniStore.Api.csproj" />
   </ItemGroup>
 
   <ItemGroup>
